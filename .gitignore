@@ -1,0 +1,13 @@
+# Ignore datasets
+data/
+
+# Ignore cache
+__pycache__/
+.ipynb_checkpoints/
+
+# Ignore large model weights if needed
+*.pth
+*.pt
+
+# Ignore zip files
+*.zip
